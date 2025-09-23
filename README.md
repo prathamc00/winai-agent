@@ -2,11 +2,11 @@
 
 An intelligent Windows automation agent that uses natural language processing to understand user commands and execute Windows automation tasks.
 
-## 🚀 Overview
+##  Overview
 
 The Windows AI Agent processes natural language commands and converts them into automated Windows actions. It features a modular architecture with separate backend AI services and frontend interfaces for seamless user interaction.
 
-## 🏗️ Architecture
+# Architecture
 
 ```
 windows-ai-agent/
